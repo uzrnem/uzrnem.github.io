@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PhotoFrame Tiles</title>
+  <style>
+    :root {
+      --bg: #faf8f6;
+      --surface: #ffffff;
+      --text: #1f1b19;
+      --muted: #5c534e;
+      --accent: #7e331a;
+      --border: #e5ddd8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141110;
+        --surface: #1e1a18;
+        --text: #f2ece9;
+        --muted: #b8aea8;
+        --accent: #ffb59e;
+        --border: #332c28;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.5rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> PhotoFrame Tiles (<code>com.github.uzrnem.photoframetiles</code>)<br />
+      <strong>Developer:</strong> Bhagyesh Sunil Patel<br />
+      <strong>Effective Date:</strong> December 12, 2026
+    </p>
+
+    <p>
+      PhotoFrame Tiles is designed with privacy first. The app operates entirely offline on your device and does not collect, sell, rent, or transmit your personal data or photos to any server.
+    </p>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <ul>
+      <li>We do not collect personal information, account credentials, device identifiers, or location data.</li>
+      <li>We do not use analytics, crash-reporting SDKs, advertising networks, or tracking technologies.</li>
+      <li>The app does not request internet access (<code>android.permission.INTERNET</code> is not used).</li>
+    </ul>
+
+    <h2>2. Photos &amp; Storage Permissions</h2>
+    <p>
+      To let you pick images from your device for your homescreen photo widgets, PhotoFrame Tiles requests access to your device media library:
+    </p>
+    <ul>
+      <li><code>READ_MEDIA_IMAGES</code> (Android 13+) or <code>READ_EXTERNAL_STORAGE</code> (Android 12 and below).</li>
+    </ul>
+    <p>
+      Selected photos are processed and copied into the app's private local storage so your widgets remain reliable even if the original file is moved. Your photos never leave your device unless you explicitly choose to export a backup.
+    </p>
+
+    <h2>3. Local Data &amp; Backups</h2>
+    <ul>
+      <li><strong>App Preferences &amp; Widget Settings:</strong> Widget layouts, titles, crop adjustments, and theme preferences are stored locally on your device using Android <code>SharedPreferences</code>.</li>
+      <li><strong>Backup Export &amp; Import:</strong> When you export or import a backup archive (<code>.zip</code>), you choose the file location using Android's system document picker. The app has no access to any other files outside what you explicitly select.</li>
+      <li>Uninstalling the app removes all locally stored widget data, cached images, and preferences.</li>
+    </ul>
+
+    <h2>4. Third-Party Links</h2>
+    <p>
+      The About Us screen includes external links to the developer's GitHub and LinkedIn profiles. Opening those links launches your device's web browser and is governed by the respective third-party privacy policies.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Because PhotoFrame Tiles does not collect any personal data from any user, it does not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If this policy is updated in a future release, the revised version and effective date will be published at this location.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, you can reach the developer, <strong>Bhagyesh Sunil Patel</strong>, via GitHub at <a href="https://github.com/uzrnem" rel="noopener noreferrer">https://github.com/uzrnem</a>.
+    </p>
+  </main>
+</body>
+</html>
