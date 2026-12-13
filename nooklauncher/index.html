@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nook Launcher — Wallpapers</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --surface: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #7aa2f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #181c26 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 32px 20px 56px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 36px; }
+    header h1 { font-size: 1.9rem; font-weight: 600; letter-spacing: -0.02em; }
+    header p { color: var(--muted); margin-top: 8px; font-size: 0.95rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      backdrop-filter: blur(16px);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, 0.28); }
+    .preview {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background: #141720;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      gap: 12px;
+    }
+    .title { font-size: 1rem; font-weight: 500; }
+    .dims { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: rgba(255, 255, 255, 0.22); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Nook Launcher Wallpapers</h1>
+      <p>Tap any wallpaper to view full size or download it for your home screen.</p>
+    </header>
+    <main class="grid">
+      <article class="card">
+        <a href="prism_ribbon_dark.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="prism_ribbon_dark.jpg" alt="Prism Ribbon" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Prism Ribbon</div>
+            <div class="dims">2048 × 1280</div>
+          </div>
+          <a class="btn" href="prism_ribbon_dark.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="crystal_lotus_light.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="crystal_lotus_light.jpg" alt="Crystal Lotus" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Crystal Lotus</div>
+            <div class="dims">2496 × 1560</div>
+          </div>
+          <a class="btn" href="crystal_lotus_light.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="amber_wave_dark.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="amber_wave_dark.jpg" alt="Amber Wave" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Amber Wave</div>
+            <div class="dims">2496 × 1560</div>
+          </div>
+          <a class="btn" href="amber_wave_dark.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="emerald_flow_dark.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="emerald_flow_dark.jpg" alt="Emerald Flow" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Emerald Flow</div>
+            <div class="dims">2240 × 1400</div>
+          </div>
+          <a class="btn" href="emerald_flow_dark.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="rose_rings_warm.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="rose_rings_warm.jpg" alt="Rose Rings" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Rose Rings</div>
+            <div class="dims">2496 × 1560</div>
+          </div>
+          <a class="btn" href="rose_rings_warm.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="nordic_dune_light.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="nordic_dune_light.jpg" alt="Nordic Dune" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Nordic Dune</div>
+            <div class="dims">1344 × 756</div>
+          </div>
+          <a class="btn" href="nordic_dune_light.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="obsidian_aurora_dark.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="obsidian_aurora_dark.jpg" alt="Obsidian Aurora" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Obsidian Aurora</div>
+            <div class="dims">1344 × 756</div>
+          </div>
+          <a class="btn" href="obsidian_aurora_dark.jpg" download>Download</a>
+        </div>
+      </article>
+      <article class="card">
+        <a href="botanical_mist_dark.jpg" target="_blank" rel="noopener">
+          <img class="preview" src="botanical_mist_dark.jpg" alt="Botanical Mist" loading="lazy" />
+        </a>
+        <div class="meta">
+          <div>
+            <div class="title">Botanical Mist</div>
+            <div class="dims">1344 × 756</div>
+          </div>
+          <a class="btn" href="botanical_mist_dark.jpg" download>Download</a>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
