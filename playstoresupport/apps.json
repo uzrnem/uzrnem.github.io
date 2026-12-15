@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-15",
+  "donationUrl": "https://uzrnem.github.io/playstoresupport/donation.html",
+  "apps": [
+    {
+      "id": "nook",
+      "packageName": "com.github.uzrnem.nooklauncher",
+      "name": "Nook Glassy Launcher and Locker",
+      "shortDescription": "Frosted home screen & app lock",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/nook.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.nooklauncher",
+      "features": ["Locker for apps", "Timely locker", "Glassy home screen", "Notification badges", "No ads"]
+    },
+    {
+      "id": "photoframe",
+      "packageName": "com.github.uzrnem.photoframetiles",
+      "name": "PhotoFrame Tiles Widget",
+      "shortDescription": "Live home screen photo grids",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/photoframe.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.photoframetiles",
+      "features": ["Photo widgets in 5 sizes", "Auto-changing photos", "Custom crop", "Backup and restore", "No ads"]
+    },
+    {
+      "id": "moosick",
+      "packageName": "com.github.uzrnem.moosick",
+      "name": "Moosick Audio Video Player",
+      "shortDescription": "Fast offline music & video player",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/moosick.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.moosick",
+      "features": ["Plays music and video offline", "Equalizer and sleep timer", "Playlists and queue", "Video speed up to 2x", "No ads"]
+    },
+    {
+      "id": "fotozz",
+      "packageName": "com.github.uzrnem.fotozz",
+      "name": "Photos Gallery and Locker",
+      "shortDescription": "Encrypted private media vault",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/fotozz.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.fotozz",
+      "features": ["Locker for photos and videos", "Biometric private folder", "Trash and restore", "Crop and rotate", "No ads"]
+    },
+    {
+      "id": "pdfmaster",
+      "packageName": "com.github.uzrnem.pdfmaster",
+      "name": "PDF Master",
+      "shortDescription": "Offline PDF toolkit: merge, sign, redact",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/pdfmaster.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.pdfmaster",
+      "features": ["Merge, split and compress", "E-signatures", "Permanent redaction", "Scan documents", "No ads"]
+    },
+    {
+      "id": "torrloader",
+      "packageName": "com.github.uzrnem.torrloader",
+      "name": "Super Downloader",
+      "shortDescription": "Fast downloads, torrents and browser",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/torrloader.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.torrloader",
+      "features": ["Multi-threaded downloads", "Magnet links and torrents", "Built-in browser", "Wi-Fi only mode", "No ads"]
+    }
+  ]
+}

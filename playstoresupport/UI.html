@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More Apps &amp; Support — Nook App Suite</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="088613f46916b37e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-dark-background px-gutter-md pt-gutter-lg pb-24 flex flex-col gap-gutter-lg relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon-dark" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container/80 backdrop-blur-md text-dark-on-surface border border-dark-outline-variant/60 transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance">
+            More Apps &amp; Support
+          </h1>
+        </div>
+        <div class="flex items-center gap-gutter-sm pl-11">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live JSON connected" class="inline-block w-2 h-2 rounded-full bg-success shrink-0"></span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            Powered by a live JSON catalog
+          </p>
+        </div>
+      </div>
+
+      <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-dark-surface-container/80 border border-dark-outline-variant/60 font-mono text-mono-sm text-dark-on-surface-variant shrink-0">
+        v2.4
+      </span>
+    </header>
+
+    <!-- 2-Column Sibling Apps Grid -->
+    <main class="flex flex-col gap-gutter-lg">
+      <section aria-labelledby="sibling-apps-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="sibling-apps-heading" data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface-variant">
+            Indie Kotlin Suite (6)
+          </h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-primary">
+            catalog.json
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+
+          <!-- App 1: Current App -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-primary/50 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-start justify-between gap-1.5">
+                <div class="w-11 h-11 rounded-md bg-dark-primary-container/30 border border-dark-primary/40 flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">grid_view</span>
+                </div>
+                <span data-component-id="badge-status-dark" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Current App</span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  Nook Glassy Launcher and Locker
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Frosted home screen &amp; app lock
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" type="button" onclick="showToast(&#39;Nook Glassy Launcher and Locker is already open&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-surface-container-highest text-dark-on-surface border border-dark-outline-variant/70 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright active:scale-95">
+                <span data-design-text-token="label-md">Open</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- App 2 -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="w-11 h-11 rounded-md bg-dark-tertiary-container/30 border border-dark-tertiary/40 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-dark-tertiary" aria-hidden="true">dashboard</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  PhotoFrame Tiles Widget
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Live home screen photo grids
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Opening Play Store for PhotoFrame Tiles Widget...&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary active:scale-95">
+                <span data-design-text-token="label-md">Install</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- App 3 -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="w-11 h-11 rounded-md bg-dark-secondary-container/50 border border-dark-secondary/40 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">music_note</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  Moosick Audio Video Player
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Gapless FLAC &amp; 4K playback
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Opening Play Store for Moosick Audio Video Player...&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary active:scale-95">
+                <span data-design-text-token="label-md">Install</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- App 4 -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="w-11 h-11 rounded-md bg-dark-primary-container/30 border border-dark-primary/40 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">photo_library</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  Photos Gallery and Locker
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Encrypted private media vault
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Opening Play Store for Photos Gallery and Locker...&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary active:scale-95">
+                <span data-design-text-token="label-md">Install</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- App 5 -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="w-11 h-11 rounded-md bg-dark-tertiary-container/30 border border-dark-tertiary/40 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-dark-tertiary" aria-hidden="true">description</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  PDF master and docx
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Fast offline PDF &amp; DOCX reader
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Opening Play Store for PDF master and docx...&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary active:scale-95">
+                <span data-design-text-token="label-md">Install</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- App 6 -->
+          <article data-component-id="card-app-dark" data-component-type="card" data-component-variant="action" class="h-full p-3 rounded-lg bg-dark-surface-container/75 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="w-11 h-11 rounded-md bg-dark-secondary-container/50 border border-dark-secondary/40 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg text-dark-secondary" aria-hidden="true">downloading</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface leading-snug">
+                  Torrloader and Torrent
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  Lightweight magnet fetcher
+                </p>
+              </div>
+            </div>
+            <footer class="pt-1">
+              <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Opening Play Store for Torrloader and Torrent...&#39;)" class="w-full min-h-10 inline-flex items-center justify-center px-3 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary active:scale-95">
+                <span data-design-text-token="label-md">Install</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Support Development Card -->
+      <section aria-labelledby="support-heading" data-component-id="card-section-dark" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="support-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">
+            Support Development
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Help keep our Kotlin utilities fast, offline-friendly, and independent.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <button data-component-id="button-with-icon-dark" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showToast(&#39;Opening donation options...&#39;)" class="w-full min-h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-dark-surface-container-high text-dark-tertiary border border-dark-tertiary/40 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-lg">Send a Donation</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Request Customization Card -->
+      <section aria-labelledby="custom-heading" data-component-id="card-section-dark" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="custom-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">
+            Request Customization
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Want a custom launcher gesture, tile layout, or format tool? Tell us what to build next.
+          </p>
+        </div>
+
+        <button data-component-id="button-with-icon-dark" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openRequestModal()" class="w-full min-h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+          <span data-design-text-token="label-lg">Ask for Custom Features</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Toast Feedback -->
+    <div id="mobile-toast" role="status" aria-live="polite" hidden class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-32px)] max-w-sm px-gutter-md py-3 rounded-full bg-dark-inverse-surface text-dark-inverse-on-surface shadow-lg flex items-center justify-center text-center">
+      <span id="mobile-toast-text" data-design-text-token="label-md" class="font-label text-label-md"></span>
+    </div>
+
+    <!-- Custom Feature Request Bottom Sheet Modal -->
+    <div id="request-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden class="fixed inset-0 z-50 bg-dark-surface-container-lowest/80 backdrop-blur-sm flex items-end justify-center p-0">
+      <div class="w-full max-w-md rounded-t-xl bg-dark-surface-container border-t border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">
+            Ask for Custom Features
+          </h2>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close request form" onclick="closeRequestModal()" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant/60">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form onsubmit="submitRequestForm(event)" class="flex flex-col gap-gutter-md">
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">App Name</span>
+            <select required class="w-full px-gutter-md py-2.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-body text-body-md focus:border-dark-primary focus:ring-2 focus:ring-dark-primary/30 focus:outline-none">
+              <option value="Nook Glassy Launcher and Locker">Nook Glassy Launcher and Locker</option>
+              <option value="PhotoFrame Tiles Widget">PhotoFrame Tiles Widget</option>
+              <option value="Moosick Audio Video Player">Moosick Audio Video Player</option>
+              <option value="Photos Gallery and Locker">Photos Gallery and Locker</option>
+              <option value="PDF master and docx">PDF master and docx</option>
+              <option value="Torrloader and Torrent">Torrloader and Torrent</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Feature Idea</span>
+            <textarea required rows="3" placeholder="Describe the customization or feature you want..." class="w-full px-gutter-md py-2.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-body text-body-md placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-2 focus:ring-dark-primary/30 focus:outline-none"></textarea>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Contact Email</span>
+            <input type="email" placeholder="you@example.com (optional)" class="w-full px-gutter-md py-2.5 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-body text-body-md placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-2 focus:ring-dark-primary/30 focus:outline-none">
+          </label>
+
+          <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="submit" class="w-full min-h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Send Feature Request</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('mobile-toast');
+      const text = document.getElementById('mobile-toast-text');
+      text.textContent = message;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+    }
+    function openRequestModal() {
+      document.getElementById('request-modal').hidden = false;
+    }
+    function closeRequestModal() {
+      document.getElementById('request-modal').hidden = true;
+    }
+    function submitRequestForm(e) {
+      e.preventDefault();
+      closeRequestModal();
+      showToast('Feature request sent — thank you!');
+      e.target.reset();
+    }
+  </script>
+
+
+</body></html>

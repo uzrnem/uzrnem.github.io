@@ -11,8 +11,8 @@ td,th{border:1px solid #e5e7eb;padding:8px;text-align:left;vertical-align:top}th
 <p>This page mirrors the Google Play Data safety form for PDF Master.</p>
 <table><tr><th>Question</th><th>Answer</th></tr>
 <tr><td>Does the app collect or share user data?</td><td>No. No data is collected by or shared with the developer or third parties.</td></tr>
-<tr><td>Does the app use the internet?</td><td>No. The INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed from the app. (Google Play services, which provides the document scanner, has its own network access governed by Google's policy.)</td></tr>
-<tr><td>Is data encrypted in transit?</td><td>Not applicable: the app transmits no data.</td></tr>
+<tr><td>Does the app use the internet?</td><td>Only to load the public Support &amp; more apps list (app names, logos, Play Store links). No documents or user data are sent. ACCESS_NETWORK_STATE is explicitly removed. (Google Play services, which provides the document scanner, has its own network access governed by Google's policy.)</td></tr>
+<tr><td>Is data encrypted in transit?</td><td>The app list is fetched over HTTPS. No user data is transmitted.</td></tr>
 <tr><td>Can users request data deletion?</td><td>All data is local. Delete documents and signatures in the app, or clear storage / uninstall in Android settings.</td></tr>
 <tr><td>Ads or analytics?</td><td>None.</td></tr>
 <tr><td>Account required?</td><td>No.</td></tr></table>
@@ -22,7 +22,7 @@ td,th{border:1px solid #e5e7eb;padding:8px;text-align:left;vertical-align:top}th
 <table><tr><th>Permission</th><th>Purpose</th></tr>
 <tr><td>Camera (not held by the app)</td><td>Document scanning via Google Play services and "Take photo" for a paper signature use the system camera.</td></tr>
 <tr><td>Storage</td><td>None requested. The system file picker and MediaStore are used.</td></tr>
-<tr><td>Internet</td><td>None; removed.</td></tr></table>
+<tr><td>INTERNET</td><td>Load the Support &amp; more apps list only.</td></tr></table>
 <h2>Contact</h2>
 <p>Developer: Bhagyesh Sunil Patel (<a href="https://github.com/uzrnem">GitHub</a>, <a href="https://www.linkedin.com/in/uzrnem/">LinkedIn</a>)<br>Email: <a href="mailto:uzrnem@gmail.com">uzrnem@gmail.com</a></p>
 </body></html>

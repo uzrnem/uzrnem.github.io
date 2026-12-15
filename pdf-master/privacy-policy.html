@@ -11,7 +11,7 @@ td,th{border:1px solid #e5e7eb;padding:8px;text-align:left;vertical-align:top}th
 <p>PDF Master is an offline-first Android PDF toolkit (merge, split, compress, scan, sign, redact, convert and more). This policy describes what the app does with your data.</p>
 <h2>Summary</h2>
 <ul><li>PDF Master does <strong>not</strong> collect, transmit or sell any personal data.</li>
-<li>The app does not request the Android internet permission. It has no account system, no analytics, no advertising and no crash reporting.</li>
+<li>Your documents are never uploaded. PDF Master uses the internet only for the <strong>Support &amp; more apps</strong> screen, which downloads a public list of apps (<code>apps.json</code> from uzrnem.github.io) and logos. No personal data, files or device identifiers are sent with that request. The screen's "Ask for customization" form opens your email app; nothing is sent until you press Send there. It has no account system, no analytics, no advertising and no crash reporting.</li>
 <li>All processing happens on your device. No cloud uploads, no API keys.</li></ul>
 <h2>Data that stays on your device</h2>
 <ul><li><strong>Documents you create</strong> (merged, split, compressed, signed, redacted, scanned or converted files) are stored in the app's private storage until you delete them or uninstall the app. Their text is indexed on the device so you can search them offline.</li>
@@ -25,7 +25,7 @@ td,th{border:1px solid #e5e7eb;padding:8px;text-align:left;vertical-align:top}th
 <h2>Permissions</h2>
 <ul><li><strong>Camera:</strong> used only by the Play services document scanner and by "Take photo" for a paper signature, through the system camera app. PDF Master itself does not hold the camera permission.</li>
 <li><strong>Storage:</strong> no storage permission is requested. Files are read and written through the Android system file picker and MediaStore.</li>
-<li><strong>Internet:</strong> not requested.</li></ul>
+<li><strong>Internet:</strong> used only to load the Support &amp; more apps list.</li></ul>
 <h2>Redaction</h2>
 <p>Redacted areas are permanently rasterized so the underlying text is removed from the output file. Always check the output before sharing it.</p>
 <h2>Deleting your data</h2>
