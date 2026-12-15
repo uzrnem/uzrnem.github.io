@@ -52,10 +52,10 @@
       "id": "torrloader",
       "packageName": "com.github.uzrnem.torrloader",
       "name": "Super Downloader",
-      "shortDescription": "Fast downloads, torrents and browser",
+      "shortDescription": "Fast multi-threaded download manager",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/torrloader.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.torrloader",
-      "features": ["Multi-threaded downloads", "Magnet links and torrents", "Built-in browser", "Wi-Fi only mode", "No ads"]
+      "features": ["Multi-threaded downloads", "Pause, resume and queue", "Built-in browser that catches downloads", "Wi-Fi only mode", "No ads"]
     }
   ]
 }
