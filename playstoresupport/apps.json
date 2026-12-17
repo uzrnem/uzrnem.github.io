@@ -147,6 +147,22 @@
       ],
       "privacyPolicyUrl": "https://uzrnem.github.io/torrloader/privacy-policy.html",
       "termsUrl": "https://uzrnem.github.io/torrloader/terms.html"
+    },
+    {
+      "id": "drawingkids",
+      "packageName": "com.github.uzrnem.drawingkids",
+      "name": "Drawing Kids",
+      "shortDescription": "Drawing and coloring fun for ages 3-6",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/drawingkids.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.drawingkids",
+      "features": [
+        "158 drawing pages in 13 categories",
+        "Trace the dotted lines, then color inside",
+        "Gentle touch, no wrong moves",
+        "Works offline",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/drawingkids/privacy-policy.html"
     }
   ]
 }
