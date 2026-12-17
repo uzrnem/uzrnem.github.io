@@ -13,6 +13,10 @@ label{display:block;margin:12px 0 4px;font-weight:600;font-size:.9rem}input,text
 <h1>More Apps &amp; Support</h1>
 <p class="muted" id="status">Loading apps...</p>
 <div class="grid" id="apps"></div>
+<h2>Games &amp; developer tools</h2>
+<div id="more"></div>
+<h2>Developer &amp; company</h2>
+<div id="about" class="card"></div>
 <h2>Support development</h2>
 <p>Help keep these apps fast, ad-free and independent.</p>
 <p><a class="btn alt" id="donate" href="donation.html">Send a donation</a></p>
@@ -32,6 +36,12 @@ fetch('apps.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   document.getElementById('status').textContent='Updated '+d.updated;
   if(d.donationUrl)document.getElementById('donate').href=d.donationUrl;
   const g=document.getElementById('apps'),sel=document.getElementById('app');
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+  const links=(box,arr)=>(arr||[]).forEach(l=>{const a=el('a','',l.label);a.href=l.url;box.append(a,document.createTextNode(' '))});
+  const about=document.getElementById('about');
+  [['Developer',d.developer],['Company',d.company]].forEach(([t,p])=>{if(!p)return;const h=el('h3','',t+': '+p.name);const q=el('p','',p.about||'');const l=el('p');links(l,p.links);about.append(h,q,l)});
+  const more=document.getElementById('more');
+  (d.more||[]).forEach(grp=>{more.append(el('h3','',grp.title));const gg=el('div','grid');grp.items.forEach(i=>{const c=el('article','card');c.append(el('h3','',i.name),el('p','',i.description||''));const b=el('a','btn','Open');b.href=i.url;c.append(b);gg.append(c)});more.append(gg)});
   d.apps.forEach(a=>{
     const c=document.createElement('article');c.className='card';
     const img=document.createElement('img');img.src=a.logoUrl;img.alt='';

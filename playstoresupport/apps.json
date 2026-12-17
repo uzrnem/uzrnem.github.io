@@ -1,7 +1,53 @@
 {
-  "schemaVersion": 1,
-  "updated": "2026-12-15",
+  "schemaVersion": 2,
+  "updated": "2026-12-17",
   "donationUrl": "https://uzrnem.github.io/playstoresupport/donation.html",
+  "developer": {
+    "name": "Bhagyesh Sunil Patel",
+    "about": "I am Software Developer, passionate about creating innovative and user-friendly Android applications, Games and developer tools",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/uzrnem"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/uzrnem/"
+      }
+    ]
+  },
+  "company": {
+    "name": "Ekdantay Tech",
+    "about": "Ekdantay Tech builds Android apps, games and developer tools.",
+    "links": []
+  },
+  "more": [
+    {
+      "title": "Games",
+      "items": [
+        {
+          "name": "Bricks Game",
+          "description": "Play free in your browser",
+          "url": "https://uzrnem.github.io/snake.html"
+        },
+        {
+          "name": "Heart of 7",
+          "description": "Badam Satti card game by GemTul",
+          "url": "https://gemtul.firebaseapp.com/home.html"
+        }
+      ]
+    },
+    {
+      "title": "Developer tools",
+      "items": [
+        {
+          "name": "Devtul",
+          "description": "Offline tools for developers",
+          "url": "https://devtul.firebaseapp.com"
+        }
+      ]
+    }
+  ],
   "apps": [
     {
       "id": "nook",
@@ -10,7 +56,14 @@
       "shortDescription": "Frosted home screen & app lock",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/nook.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.nooklauncher",
-      "features": ["Locker for apps", "Timely locker", "Glassy home screen", "Notification badges", "No ads"]
+      "features": [
+        "Locker for apps",
+        "Timely locker",
+        "Glassy home screen",
+        "Notification badges",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/nooklauncher/privacy-policy.html"
     },
     {
       "id": "photoframe",
@@ -19,7 +72,14 @@
       "shortDescription": "Live home screen photo grids",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/photoframe.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.photoframetiles",
-      "features": ["Photo widgets in 5 sizes", "Auto-changing photos", "Custom crop", "Backup and restore", "No ads"]
+      "features": [
+        "Photo widgets in 5 sizes",
+        "Auto-changing photos",
+        "Custom crop",
+        "Backup and restore",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/photoframe/privacy-policy.html"
     },
     {
       "id": "moosick",
@@ -28,7 +88,15 @@
       "shortDescription": "Fast offline music & video player",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/moosick.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.moosick",
-      "features": ["Plays music and video offline", "Equalizer and sleep timer", "Playlists and queue", "Video speed up to 2x", "No ads"]
+      "features": [
+        "Plays music and video offline",
+        "Equalizer and sleep timer",
+        "Playlists and queue",
+        "Video speed up to 2x",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/moosick/privacy-policy.html",
+      "termsUrl": "https://uzrnem.github.io/moosick/terms.html"
     },
     {
       "id": "fotozz",
@@ -37,7 +105,14 @@
       "shortDescription": "Encrypted private media vault",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/fotozz.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.fotozz",
-      "features": ["Locker for photos and videos", "Biometric private folder", "Trash and restore", "Crop and rotate", "No ads"]
+      "features": [
+        "Locker for photos and videos",
+        "Biometric private folder",
+        "Trash and restore",
+        "Crop and rotate",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/fotozz/privacy-policy.html"
     },
     {
       "id": "pdfmaster",
@@ -46,7 +121,15 @@
       "shortDescription": "Offline PDF toolkit: merge, sign, redact",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/pdfmaster.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.pdfmaster",
-      "features": ["Merge, split and compress", "E-signatures", "Permanent redaction", "Scan documents", "No ads"]
+      "features": [
+        "Merge, split and compress",
+        "E-signatures",
+        "Permanent redaction",
+        "Scan documents",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/pdf-master/privacy-policy.html",
+      "termsUrl": "https://uzrnem.github.io/pdf-master/terms.html"
     },
     {
       "id": "torrloader",
@@ -55,7 +138,15 @@
       "shortDescription": "Fast multi-threaded download manager",
       "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/torrloader.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.torrloader",
-      "features": ["Multi-threaded downloads", "Pause, resume and queue", "Built-in browser that catches downloads", "Wi-Fi only mode", "No ads"]
+      "features": [
+        "Multi-threaded downloads",
+        "Pause, resume and queue",
+        "Built-in browser that catches downloads",
+        "Wi-Fi only mode",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/torrloader/privacy-policy.html",
+      "termsUrl": "https://uzrnem.github.io/torrloader/terms.html"
     }
   ]
 }
