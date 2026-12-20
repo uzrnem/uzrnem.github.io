@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "donationUrl": "https://uzrnem.github.io/playstoresupport/donation.html",
   "developer": {
     "name": "Bhagyesh Sunil Patel",
@@ -163,6 +163,22 @@
         "No ads"
       ],
       "privacyPolicyUrl": "https://uzrnem.github.io/drawingkids/privacy-policy.html"
+    },
+    {
+      "id": "chesskids",
+      "packageName": "com.github.uzrnem.chesskids",
+      "name": "Little Chess Heroes",
+      "shortDescription": "Chess pieces and moves for ages 2-4",
+      "logoUrl": "https://uzrnem.github.io/playstoresupport/logos/chesskids.png",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.uzrnem.chesskids",
+      "features": [
+        "Six chess heroes with slow animated moves",
+        "Tap and drag practice with stars and stickers",
+        "English, Hindi, Gujarati and Marathi",
+        "Works offline",
+        "No ads"
+      ],
+      "privacyPolicyUrl": "https://uzrnem.github.io/chesskids/privacy-policy.html"
     }
   ]
 }
